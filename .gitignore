@@ -1,0 +1,75 @@
+# ==========================================
+# SOC N1 HOMELAB - GITIGNORE
+# ==========================================
+
+# Credenciais e chaves
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Arquivos contendo senhas/credenciais
+password*
+credentials*
+secrets*
+
+# Logs
+*.log
+
+# Dumps
+*.dump
+
+# Backups
+*.bak
+*.backup
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+.Trash-*
+
+# IDE / Editores
+.vscode/
+.idea/
+
+# Arquivos de sistema
+.DS_Store
+
+# Chaves SSH privadas
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Terraform / Cloud
+*.tfstate
+*.tfstate.*
+
+# Arquivos sensíveis AWS
+.aws/
+credentials
+
+# Splunk
+splunk.secret
+
+# Certificados
+*.crt
+*.cer
